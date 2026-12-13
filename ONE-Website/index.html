@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <title>ONE — One board. The whole world.</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="top">
+      <a class="brand" href="/" aria-label="ONE home">ONE<span>.</span></a>
+      <p class="tagline">One board. The whole world.</p>
+    </header>
+
+    <section class="intro">
+      <h1>ONE</h1>
+      <p>One place for the world to leave a message.</p>
+    </section>
+
+    <section class="composer" aria-label="Add a message">
+      <form id="message-form">
+        <label class="sr-only" for="message-input">Your message</label>
+        <textarea id="message-input" maxlength="1000" placeholder="Write a message for the world..." required></textarea>
+        <div class="compose-bottom">
+          <span id="char-count">0 / 1000</span>
+          <button id="post-button" type="submit">Add to ONE <span aria-hidden="true">→</span></button>
+        </div>
+      </form>
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+    </section>
+
+    <section class="board-section">
+      <div class="board-heading">
+        <h2>The board</h2>
+        <span id="message-total">Loading messages…</span>
+      </div>
+      <div id="messages" class="messages" aria-live="polite">
+        <div class="empty">Loading the world's messages…</div>
+      </div>
+    </section>
+
+    <footer>ONE — A message board for everyone.</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "name": "one-world-message-board",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ONE - one public message board for the whole world",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
